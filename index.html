@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HARI OM DHOSA — A Taste of Tradition | Pure Veg South Indian, Rajkot, Gujarat</title>
+  <meta
+    name="description"
+    content="Hari Om Dhosa in Rajkot, Gujarat serves pure vegetarian South Indian cuisine — Garlic Sada, Masala & Maisure Dosas, Cheese Dosas, Uttapam, Dosai Fries, and Buttermilk."
+  />
+  <meta name="theme-color" content="#541B19" />
+
+  <!-- Fonts: Playfair Display (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css?v=5" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+
+  <!-- Structured Data (accurate non-fabricated fields only) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "HARI OM DHOSA",
+      "slogan": "A Taste of Tradition",
+      "servesCuisine": "South Indian",
+      "telephone": "+91 98982 96141",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rajkot",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       STICKY NAVIGATION BAR
+       ======================================================================== -->
+  <header class="site-header on-dark" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" aria-label="HARI OM DHOSA Home">
+        <svg class="brand-emblem" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.2" opacity="0.7" />
+          <path d="M20 7c3.5 4.2 5 7.4 5 10.2A5 5 0 0 1 15 17.2C15 14.4 16.5 11.2 20 7Z" stroke="currentColor" stroke-width="1.4" />
+          <path d="M12 24h16l-2.2 4.5H14.2L12 24Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+          <line x1="15" y1="31.5" x2="25" y2="31.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+          <circle cx="20" cy="17.2" r="1.4" fill="currentColor" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">HARI OM DHOSA</span>
+          <span class="brand-sub">Rajkot · Gujarat</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="btn btn-primary-gold btn-sm header-cta">Book a Table</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div>
+        <div class="drawer-header">
+          <span class="brand-name" style="color: var(--color-gold-light);">HARI OM DHOSA</span>
+          <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Mobile links">
+          <a href="#home" class="drawer-link">Home <span aria-hidden="true">→</span></a>
+          <a href="#about" class="drawer-link">About <span aria-hidden="true">→</span></a>
+          <a href="#menu" class="drawer-link">Menu <span aria-hidden="true">→</span></a>
+          <a href="#gallery" class="drawer-link">Gallery <span aria-hidden="true">→</span></a>
+          <a href="#reviews" class="drawer-link">Reviews <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="drawer-link">Contact <span aria-hidden="true">→</span></a>
+        </nav>
+      </div>
+      <div class="drawer-footer">
+        <a href="#booking" class="btn btn-primary-gold btn-block">Book a Table</a>
+        <p class="drawer-location">Rajkot, Gujarat, India · Pure Vegetarian</p>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         CINEMATIC HERO SECTION (Reference 3-Panel Triptych + Editorial Framing)
+         ====================================================================== -->
+    <section class="hero on-dark" id="home" aria-labelledby="hero-title">
+      <div class="hero-backdrop-photo" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Architectural Gold Corner Brackets & Bottom-Left Curves -->
+      <div class="hero-corner-bracket hero-corner-tr" aria-hidden="true"></div>
+      <div class="hero-corner-bracket hero-corner-br" aria-hidden="true"></div>
+      <svg class="hero-corner-curves" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M0 180C22 108 66 56 112 22C74 72 52 124 48 180H0Z" fill="#E2C278" opacity="0.72" />
+        <path d="M46 180C56 122 86 78 134 46C104 92 88 136 86 180H46Z" stroke="#E2C278" stroke-width="2.5" opacity="0.55" />
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-bar">Pure Veg · Rajkot, Gujarat</div>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title-script">Hari Om</span>
+            <span class="hero-title-bold">SOUTH INDIAN</span>
+          </h1>
+          <p class="hero-tagline">A Taste of Tradition</p>
+          <p class="hero-description">
+            Authentic Pure Veg South Indian kitchen in Rajkot — crisp Oil &amp; Butter dosas,
+            Cheese Dosas, fluffy Uttapam, and signature Dosai Fries made fresh with love.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary-gold">Explore Menu</a>
+            <a href="#booking" class="btn btn-outline-light">Book a Table</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>Pure Veg</strong>
+              <span>100% Vegetarian</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Oil &amp; Butter</strong>
+              <span>Made to Order</span>
+            </div>
+            <div class="hero-stat">
+              <strong>+91 98982 96141</strong>
+              <span>Ayakkannu V. · Rajkot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Panel Triptych Visual Showcase -->
+        <div class="hero-stage" aria-label="Featured South Indian dishes triptych">
+          <div class="hero-triptych" id="hero-stage-inner">
+            <a href="#menu" class="triptych-panel" aria-label="Explore Uttapam Varieties">
+              <img src="assets/images/dish-uttapam.jpg" alt="Sada and Mix Uttapam served on banana leaf" fetchpriority="high" />
+              <div class="triptych-caption">
+                <span>Uttapam</span>
+                <strong>Sada &amp; Mix</strong>
+              </div>
+              <div class="triptych-bar triptych-bar-bottom" aria-hidden="true"></div>
+            </a>
+
+            <a href="#menu" class="triptych-panel triptych-panel-center" aria-label="Explore Masala & Cheese Dosas">
+              <div class="triptych-bar triptych-bar-top" aria-hidden="true"></div>
+              <img src="assets/images/dish-cheese-dosa.jpg" alt="Crispy golden Cheese Masala Dosa on fresh banana leaf" fetchpriority="high" />
+              <div class="triptych-caption">
+                <span>Signature</span>
+                <strong>Cheese &amp; Masala Dosa</strong>
+              </div>
+            </a>
+
+            <a href="#menu" class="triptych-panel" aria-label="Explore Dosa Fries & Refreshments">
+              <img src="assets/images/dish-dosa-fries.jpg" alt="Crispy Dosa Fries with melted cheese and chutneys" fetchpriority="high" />
+              <div class="triptych-caption">
+                <span>Snacks</span>
+                <strong>Dosai Fries</strong>
+              </div>
+              <div class="triptych-bar triptych-bar-bottom" aria-hidden="true"></div>
+            </a>
+          </div>
+
+          <div class="hero-social-row" aria-label="Quick contact links">
+            <a href="tel:+919898296141" class="hero-circle-link" aria-label="Call Ayakkannu V.">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/919898296141" target="_blank" rel="noopener noreferrer" class="hero-circle-link" aria-label="WhatsApp Hari Om Dhosa">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+            <a href="#contact" class="hero-circle-link" aria-label="Rajkot Location & Map">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </a>
+            <a href="#menu" class="hero-circle-link" aria-label="View Full Menu">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ======================================================================
+         ABOUT SECTION — Split Editorial Layout
+         ====================================================================== -->
+    <section class="section section-offwhite" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-frame">
+            <img
+              src="assets/images/about-kitchen.jpg"
+              alt="Master chef pouring fermented batter onto a seasoned cast-iron tawa in a warm South Indian kitchen"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-caption-card">
+            <strong>Crafted Fresh Daily</strong>
+            <span>Slow-fermented batter, fragrant pure ghee, and chutneys stone-ground through the day.</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="eyebrow eyebrow-left">Our Heritage</div>
+          <h2 class="section-title" id="about-heading">Tradition Served With Love</h2>
+          <p class="about-copy">
+            At <strong>HARI OM DHOSA</strong> in Rajkot, Gujarat, every dish begins with fresh
+            ingredients and authentic South Indian recipes. From classic Sada and Garlic Sada to
+            our signature Maisure Masala, Cheese Uttapam, and crispy Dosai Fries, every plate is
+            prepared hot in pure oil or butter.
+          </p>
+          <p class="about-copy">
+            Guided by <strong>Ayakkannu V.</strong> and our dedicated kitchen team, our promise
+            remains simple: good food, good mood, honest pricing, and warm hospitality for every
+            family dining with us.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <h3>Natural Fermentation</h3>
+              <p>Balanced batter rested overnight for crisp lace edges and airy, soft idlis.</p>
+            </div>
+            <div class="pillar">
+              <h3>Warm Brass Hospitality</h3>
+              <p>Fresh banana leaves, antique brass vessels, and calm, welcoming service.</p>
+            </div>
+          </div>
+
+          <a href="#menu" class="btn btn-primary-maroon">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         INTERACTIVE FOOD MENU
+         Category tabs, search, editable prices, 3D hover tilt, veg markers
+         ====================================================================== -->
+    <section class="section section-cream" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">Signature Offerings</div>
+          <h2 class="section-title" id="menu-heading">Our Interactive Menu</h2>
+          <p class="section-lead">
+            Explore our pure vegetarian South Indian favourites. Filter by category, search dishes,
+            or enable price editing below to customize sample prices for preview.
+          </p>
+          <div class="gold-rule" aria-hidden="true"></div>
+        </header>
+
+        <div class="menu-toolbar">
+          <div class="menu-tabs-wrap">
+            <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Menu categories"></div>
+          </div>
+
+          <div class="menu-controls-bar">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <label for="menu-search" class="sr-only">Search menu dishes</label>
+              <input id="menu-search" type="search" placeholder="Search idli, dosa, pongal, coffee..." />
+            </div>
+
+            <div class="menu-edit-actions">
+              <label class="edit-toggle-label" for="toggle-edit-prices">
+                <input type="checkbox" class="edit-toggle-input" id="toggle-edit-prices" />
+                <span>Edit Sample Prices</span>
+              </label>
+              <button type="button" class="btn btn-outline-maroon btn-sm" id="reset-prices-btn" hidden>
+                Reset Prices
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-status-row">
+          <span id="menu-count-label" aria-live="polite">Loading menu...</span>
+          <span class="prototype-note">
+            Oil &amp; Butter rates from hotel menu — editable locally &amp; in Admin
+          </span>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-bottom-cta">
+          <a href="menu.html" class="btn btn-outline-maroon">Open Dedicated Menu Page</a>
+          <a href="#booking" class="btn btn-primary-maroon">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         HERITAGE EXPERIENCE BAND (Subtle Dark Maroon Contrast Rhythm)
+         ====================================================================== -->
+    <section class="section section-maroon on-dark" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">The Experience</div>
+          <h2 class="section-title" id="experience-heading">Rooted in Authentic Craft</h2>
+          <p class="section-lead">
+            Every detail — from the sound of sizzling ghee to carved teakwood seating — is shaped
+            to slow the evening down.
+          </p>
+        </header>
+
+        <div class="experience-grid">
+          <article class="exp-card reveal">
+            <span class="exp-num" aria-hidden="true">01</span>
+            <h3>Seasoned Cast-Iron Tawās</h3>
+            <p>Each dosa is spread to order on hand-seasoned iron for delicate golden lace and unmistakable aroma.</p>
+          </article>
+          <article class="exp-card reveal">
+            <span class="exp-num" aria-hidden="true">02</span>
+            <h3>Fresh Banana Leaf Service</h3>
+            <p>Meals and signature tiffins are presented on clean green banana leaves that naturally lift warm flavour.</p>
+          </article>
+          <article class="exp-card reveal">
+            <span class="exp-num" aria-hidden="true">03</span>
+            <h3>Degree Filter Coffee</h3>
+            <p>Slow-percolated South Indian coffee frothed high and poured piping hot in antique brass davara sets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FOOD GALLERY & ACCESSIBLE LIGHTBOX
+         ====================================================================== -->
+    <section class="section section-offwhite" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">Visual Story</div>
+          <h2 class="section-title" id="gallery-heading">From Our Kitchen &amp; Hall</h2>
+          <p class="section-lead">
+            A glimpse of our golden roasts, morning staples, antique brass coffee, and warm dining room.
+            Select any photograph to view it full screen.
+          </p>
+        </header>
+
+        <div class="gallery-filters" id="gallery-filters" role="group" aria-label="Filter gallery images"></div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CUSTOMER REVIEWS CAROUSEL (Clearly Labelled Sample Reviews)
+         ====================================================================== -->
+    <section class="section section-cream" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">Guest Impressions</div>
+          <h2 class="section-title" id="reviews-heading">Words Around the Table</h2>
+          <p class="section-lead">
+            Sample placeholder testimonials demonstrating our review layout until verified guest reviews are added.
+          </p>
+          <div style="margin-top: 1rem;">
+            <span class="prototype-note">Sample Reviews — Replace with genuine guest feedback</span>
+          </div>
+        </header>
+
+        <div class="reviews-wrapper">
+          <div class="reviews-track" id="reviews-track" aria-live="polite"></div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="review-prev" aria-label="Previous review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <div class="carousel-dots" id="carousel-dots"></div>
+            <button type="button" class="carousel-btn" id="review-next" aria-label="Next review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TABLE BOOKING SECTION (Validated Prototype Form)
+         ====================================================================== -->
+    <section class="section section-maroon on-dark" id="booking" aria-labelledby="booking-heading">
+      <div class="container booking-layout">
+        <div class="booking-info reveal">
+          <div class="eyebrow eyebrow-left">Reservations</div>
+          <h2 class="section-title" id="booking-heading">Book Your Table</h2>
+          <p class="section-lead">
+            Planning a family breakfast, afternoon banana leaf lunch, or quiet evening tiffin?
+            Submit your preferred time below.
+          </p>
+
+          <div class="booking-details-list">
+            <div class="booking-detail-item">
+              <strong>Location</strong>
+              <span data-setting="locationCity">Rajkot, Gujarat, India</span>
+            </div>
+            <div class="booking-detail-item">
+              <strong>Contact Person &amp; Mobile</strong>
+              <span><span data-setting="ownerName">Ayakkannu V.</span> · <span data-setting="phonePlaceholder">+91 98982 96141</span></span>
+            </div>
+            <div class="booking-detail-item">
+              <strong>Hotel Timing</strong>
+              <span data-setting="hoursPlaceholder">8:00 AM – 11:00 PM Daily (Confirm &amp; edit in Admin)</span>
+            </div>
+          </div>
+
+          <span class="prototype-note">
+            Prototype Notice: No backend is connected. Requests are stored only in your browser for preview.
+          </span>
+        </div>
+
+        <div class="booking-card reveal">
+          <div class="booking-card-header">
+            <h3>Reservation Request</h3>
+            <p style="margin: 0; font-size: var(--text-sm); color: var(--color-brown-muted);">
+              All fields marked with * are required. Not a live confirmed booking.
+            </p>
+          </div>
+
+          <form id="booking-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="booking-name">Customer Name *</label>
+                <input id="booking-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="err-name" />
+                <span class="field-error" id="err-name" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-phone">Phone Number *</label>
+                <input id="booking-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98XXX XXXXX" required aria-describedby="err-phone" />
+                <span class="field-error" id="err-phone" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-date">Booking Date *</label>
+                <input id="booking-date" name="date" type="date" required aria-describedby="err-date" />
+                <span class="field-error" id="err-date" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-time">Booking Time *</label>
+                <select id="booking-time" name="time" required aria-describedby="err-time">
+                  <option value="">Select a time</option>
+                  <option value="07:30">07:30 AM (Breakfast)</option>
+                  <option value="08:30">08:30 AM (Breakfast)</option>
+                  <option value="10:00">10:00 AM (Late Tiffin)</option>
+                  <option value="12:30">12:30 PM (Banana Leaf Meals)</option>
+                  <option value="13:30">01:30 PM (Banana Leaf Meals)</option>
+                  <option value="17:30">05:30 PM (Evening Tiffin)</option>
+                  <option value="19:00">07:00 PM (Dinner)</option>
+                  <option value="20:00">08:00 PM (Dinner)</option>
+                  <option value="21:00">09:00 PM (Dinner)</option>
+                </select>
+                <span class="field-error" id="err-time" role="alert"></span>
+              </div>
+
+              <div class="form-field full">
+                <label for="booking-guests">Number of Guests *</label>
+                <input id="booking-guests" name="guests" type="number" min="1" max="20" value="2" required aria-describedby="err-guests" />
+                <span class="field-error" id="err-guests" role="alert"></span>
+              </div>
+
+              <div class="form-field full">
+                <label for="booking-requests">Special Requests</label>
+                <textarea id="booking-requests" name="requests" placeholder="Seating preference, high chair, celebration note, or favourite dishes..."></textarea>
+              </div>
+
+              <div class="form-field full">
+                <button type="submit" class="btn btn-primary-maroon btn-block">
+                  Submit Reservation Request (Prototype)
+                </button>
+              </div>
+            </div>
+
+            <div class="form-alert" id="booking-alert" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CONTACT SECTION
+         ====================================================================== -->
+    <section class="section section-cream" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="eyebrow">Visit Us</div>
+          <h2 class="section-title" id="contact-heading">Find Us in Rajkot, Gujarat</h2>
+          <p class="section-lead">
+            Reach out directly to <strong data-setting="ownerName">Ayakkannu V.</strong> on
+            <strong data-setting="phonePlaceholder">+91 98982 96141</strong> for table enquiries
+            and orders. Street address &amp; exact timings can be updated anytime in Admin.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Location (Rajkot, Gujarat)</strong>
+                  <p data-setting="addressPlaceholder">Rajkot, Gujarat, India (Add exact street address &amp; landmark)</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Contact Person &amp; Mobile</strong>
+                  <p>
+                    <span data-setting="ownerName">Ayakkannu V.</span> ·
+                    <a id="contact-phone-link" href="tel:+919898296141" style="text-decoration: underline;" data-setting="phonePlaceholder">+91 98982 96141</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Hotel Timing</strong>
+                  <p data-setting="hoursPlaceholder">8:00 AM – 11:00 PM Daily (Confirm &amp; edit in Admin)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-ctas">
+              <a
+                id="contact-whatsapp-btn"
+                href="https://wa.me/919898296141?text=Hello%20Hari%20Om%20Dhosa%20(Rajkot)%2C%20I%20would%20like%20to%20enquire%20about%20a%20table."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary-maroon"
+              >
+                WhatsApp Now
+              </a>
+              <a
+                id="contact-directions-btn"
+                href="https://www.google.com/maps/search/?api=1&query=Rajkot+Gujarat+India"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-maroon"
+              >
+                Get Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <iframe
+              id="contact-map-iframe"
+              title="Map showing Rajkot, Gujarat region for Hari Om Dhosa"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=70.7400%2C22.2550%2C70.8550%2C22.3450&layer=mapnik"
+            ></iframe>
+            <div class="map-footer-bar">
+              <span>Rajkot, Gujarat, India (General city view — update with exact shop pin)</span>
+              <a
+                id="map-directions-link"
+                href="https://www.google.com/maps/search/?api=1&query=Rajkot+Gujarat+India"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="font-size: 1.3rem;">HARI OM DHOSA</span>
+          <span class="brand-sub" style="display: block;">A Taste of Tradition</span>
+          <p class="footer-desc">
+            Pure vegetarian South Indian dining in Rajkot, Gujarat. Crisp Oil &amp; Butter dosas,
+            Cheese Uttapam, and Dosai Fries made fresh with love.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Interactive Menu</a></li>
+            <li><a href="menu.html">Full Menu Page</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Experience</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery">Photo Gallery</a></li>
+            <li><a href="#reviews">Sample Reviews</a></li>
+            <li><a href="#booking">Book a Table</a></li>
+            <li><a href="#contact">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Location &amp; Contact</h4>
+          <p class="footer-desc" style="margin-top: 0;">
+            Rajkot, Gujarat, India<br />
+            Ayakkannu V. · +91 98982 96141
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 HARI OM DHOSA. All rights reserved. Website concept &amp; prototype.</span>
+        <a href="admin.html" class="footer-admin-link">Admin Dashboard Concept (Auth Gate)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-image" src="" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <div>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-controls">
+          <span id="lightbox-counter" style="font-size: var(--text-xs); margin-right: 0.5rem;"></span>
+          <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous photograph">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next photograph">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="js/data.js?v=5"></script>
+  <script defer src="js/app.js?v=5"></script>
+</body>
+</html>

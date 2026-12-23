@@ -1,0 +1,57 @@
+name: Deploy HARI OM DHOSA to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify static site structure and relative asset paths
+        run: |
+          test -f index.html
+          test -f menu.html
+          test -f admin.html
+          test -f css/tokens.css
+          test -f css/styles.css
+          test -f css/admin.css
+          test -f js/data.js
+          test -f js/app.js
+          test -f js/admin.js
+          test -d assets/images
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          cp -r index.html menu.html admin.html .nojekyll css js assets _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: verify-and-package
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
